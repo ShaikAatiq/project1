@@ -1,0 +1,7 @@
+Car,car1,112200,180.0,0.0,4
+Car,car2,334455,200.0,0.0,4
+Truck,truck1,123,80.0,0.0,0.0,8
+Truck,truck2,123,100.0,0.0,0.0,6
+Airplane,airplane1,123,800.0,0.0,1600.0
+Bus,bus1,Volvo9400,120.0,8,0.0,0.0
+CargoShip,cargo1,Titanic,55.0,0.0,true
